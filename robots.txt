@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ai1.ae/sitemap.xml
