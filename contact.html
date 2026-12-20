@@ -39,7 +39,7 @@
     </div>
   </header>
   <main>
-<section class="hero"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / Contact</div><p class="eyebrow">Editorial Team</p><h1>Contact AI1.ae</h1><p class="hero-lead">Suggest a verifiable UAE AI company, model, course, or conference, or report a factual update to the AI1.ae Editorial Team.</p></div></section><section class="section"><div class="container"><form class="contact-form" id="inf-contact-form"><input type="hidden" name="_subject" value="AI1.ae editorial inquiry (EN)"><input type="hidden" name="_template" value="table"><input type="hidden" name="site" value="ai1.ae"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><label>Your Name<input type="text" name="name" required></label><label>Your Email<input type="email" name="email" required></label><label>Topic<select name="topic"><option value="correction">Data or Ranking Correction</option><option value="submission">Suggest a UAE AI Organization / Model</option><option value="editorial">General Editorial Inquiry</option></select></label><label>Message (please include official primary-source URLs)<textarea name="message" required></textarea></label><button type="submit" class="inf-contact-btn">Send Message</button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></form></div></section>
+<section class="hero"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a> / Contact</div><p class="eyebrow">Editorial Team</p><h1>Contact AI1.ae</h1><p class="hero-lead">Suggest a verifiable UAE AI company, model, course, or conference, or report a factual update to the AI1.ae Editorial Team.</p></div></section><section class="section"><div class="container"><form class="contact-form" id="inf-contact-form"><input type="hidden" name="access_key" value="cd554eef-a021-4449-85c1-b8b4f5ebd660"><input type="hidden" name="from_name" value="AI1.ae Editorial Team"><input type="hidden" name="subject" value="New message via ai1.ae"><input type="hidden" name="site" value="ai1.ae"><input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off"><label>Your Name<input type="text" name="name" required></label><label>Your Email<input type="email" name="email" required></label><label>Topic<select name="topic"><option value="correction">Data or Ranking Correction</option><option value="submission">Suggest a UAE AI Organization / Model</option><option value="editorial">General Editorial Inquiry</option></select></label><label>Message (please include official primary-source URLs)<textarea name="message" required></textarea></label><button type="submit" class="inf-contact-btn">Send Message</button><p class="form-status" id="form-status" role="status" aria-live="polite"></p></form></div></section>
   </main>
   <footer class="site-footer">
     <div class="container">
@@ -69,7 +69,7 @@
   f.addEventListener("submit",function(e){
     e.preventDefault();
     st.textContent=ar?"جاري الإرسال...":"Sending...";
-    fetch("https://formsubmit.co/ajax/4473c1bc1128b8ed6e45355e2a83ff1a",{
+    fetch("https://api.web3forms.com/submit",{
       method:"POST",
       headers:{"Accept":"application/json"},
       body:new FormData(f)
